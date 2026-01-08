@@ -1,0 +1,15 @@
+{
+  "name": "react-freelancer",
+  "version": "1.0.0",
+  "description": "React-Freelancer ....",
+  "keywords": [
+    "React-Freelancer"
+  ],
+  "license": "ISC",
+  "author": "Mohin",
+  "type": "jest",
+  "main": "sorry.js",
+  "scripts": {
+    "test": "React-Freelace , Mohin"
+  }
+}
