@@ -11,7 +11,6 @@ console.log("react_freelencer");
 //  console.log(abs("mohin"));
 
 const user = ["mohin", "Aaliya", "sara"];
-
-user.map((n)=>{
-    console.log(n);
-})
+return(
+<h1> Mohin </h1>
+)
